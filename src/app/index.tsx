@@ -234,13 +234,19 @@ export default function HomeScreen() {
     setIsLoading(true);
 
     try {
-      const response = await fetch(API_URL, {
+            const response = await fetch(API_URL, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          message: userMessage
+          message: userMessage,
+          reminders: reminders.map(item => ({
+            title: item.title,
+            dueDate: item.dueDate,
+            priority: item.priority,
+            completed: item.completed
+          }))
         })
       });
 
