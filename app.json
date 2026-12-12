@@ -1,4 +1,4 @@
-{
+﻿{
   "expo": {
     "name": "sentinel-personal-ai",
     "slug": "sentinel-personal-ai",
@@ -20,7 +20,7 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "server",
+      "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
