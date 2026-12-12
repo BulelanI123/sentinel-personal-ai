@@ -10,7 +10,7 @@ import {
   View
 } from "react-native";
 
-const API_URL = "http://127.0.0.1:8000/api/chat";
+const API_URL = "https://sentinel-personal-ai.onrender.com/api/chat";
 
 const modes = [
   { name: "Observer", description: "Monitors and makes suggestions." },
